@@ -1,0 +1,1219 @@
+# MASTER PROMPT: BUILD FLOWCRAFT — A PROFESSIONAL FLOWCHART MAKER SAAS PRODUCT
+
+Act as a senior SaaS product designer, senior frontend engineer, UX architect and software developer with 10+ years of experience building professional web applications.
+
+Your task is to design and develop a complete, polished, production-quality frontend application called **FlowCraft**.
+
+Do not build just a landing page or a static UI prototype. Build a complete, functional flowchart-making web application with a professional SaaS marketing website and a fully working visual flowchart editor.
+
+The product should look and feel like an established commercial SaaS product.
+
+==================================================
+1. PRODUCT VISION AND OBJECTIVE
+==================================================
+
+Product name: FlowCraft
+
+Product category: Online Flowchart Maker / Visual Diagramming Platform.
+
+Tagline:
+"Turn Complex Ideas Into Clear Visual Flows."
+
+Product description:
+
+FlowCraft is a browser-based visual diagramming platform that allows users to create, customize, organize, save and export professional flowcharts through an intuitive drag-and-drop editor.
+
+The platform should help:
+- Students create algorithm and academic flowcharts.
+- Developers visualize program logic and system processes.
+- Business professionals document workflows.
+- Designers map user journeys and processes.
+- Beginners create diagrams without complicated tools.
+
+Core product principles:
+1. Simple to understand.
+2. Powerful editing capabilities.
+3. Professional output quality.
+4. Smooth user experience.
+5. Reliable local saving.
+6. No unnecessary complexity.
+
+IMPORTANT TECHNICAL RESTRICTIONS:
+
+This project must be FRONTEND ONLY.
+
+Do not create a backend.
+Do not use server-side databases.
+Do not implement cloud synchronization.
+Do not integrate AI APIs or AI features.
+Do not require API keys.
+Do not use paid services.
+Do not create fake functionality.
+
+All user-generated diagrams, settings and preferences must be stored locally in the browser using localStorage and IndexedDB where appropriate.
+
+The application must work on localhost without external backend dependencies.
+
+==================================================
+2. TECHNOLOGY STACK
+==================================================
+
+Use the following technologies:
+
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Flow (@xyflow/react) for the diagram editor
+- Zustand for editor state management
+- Framer Motion for animations
+- Lucide React for icons
+- React Router for navigation
+- localStorage for lightweight application preferences
+- IndexedDB using Dexie.js for diagram persistence
+- html-to-image for diagram image exports
+- jsPDF for PDF exports
+- dagre or an equivalent graph layout library for automatic arrangement
+- React Hook Form where appropriate
+
+Use reusable components and a clean modular architecture.
+
+Do not put the entire application inside one component.
+
+==================================================
+3. VISUAL DESIGN SYSTEM
+==================================================
+
+Design the entire application using a premium SaaS light-theme aesthetic.
+
+Design references:
+- Linear
+- Stripe
+- Notion
+- Framer
+- Modern professional productivity applications
+
+Do not copy their layouts directly. Use them as quality references.
+
+COLOR PALETTE:
+
+Primary background: #FFFFFF
+Secondary background: #F8FAFC
+Section background: #F1F5F9
+Primary text: #111827
+Secondary text: #64748B
+Primary brand blue: #4F46E5
+Secondary accent: #6366F1
+Soft blue: #EEF2FF
+Borders: #E2E8F0
+Success: #16A34A
+Warning: #F59E0B
+Danger: #DC2626
+
+Use colors consistently.
+
+Typography:
+
+Use Inter or Manrope as the main font.
+
+Headings:
+- Strong visual hierarchy.
+- Professional weight.
+- Slightly tight letter spacing.
+- Large but controlled font sizes.
+
+Body:
+- Readable.
+- Clean line heights.
+- Professional typography.
+
+Buttons:
+- Medium rounded corners.
+- Clear labels.
+- Consistent padding.
+- Subtle hover transitions.
+- Strong contrast.
+
+Cards:
+- White background.
+- Thin neutral borders.
+- Subtle shadows.
+- Consistent corner radius.
+
+Design requirements:
+- Spacious layouts.
+- Consistent grid system.
+- Balanced whitespace.
+- High-quality typography.
+- Minimal but meaningful gradients.
+- Subtle background decorations.
+- Smooth transitions.
+- No excessive glassmorphism.
+- No random 3D objects.
+- No unnecessary floating shapes.
+- No excessive gradients.
+- No generic AI-generated landing page appearance.
+
+The interface must look intentionally designed.
+
+==================================================
+4. WEBSITE INFORMATION ARCHITECTURE
+==================================================
+
+Create the following routes:
+
+/
+  Main marketing landing page.
+
+/about
+  Product information and mission.
+
+/templates
+  Template gallery.
+
+/dashboard
+  User's local workspace.
+
+/editor
+  Create a new flowchart.
+
+/editor/:id
+  Edit an existing saved flowchart.
+
+/help
+  Usage instructions and help.
+
+/privacy
+  Privacy information.
+
+All navigation must work.
+
+==================================================
+5. LANDING PAGE — HOME
+==================================================
+
+Create a premium SaaS landing page with the following sections.
+
+A. NAVIGATION BAR
+
+Left:
+- FlowCraft logo.
+- Simple geometric flowchart-inspired brand mark.
+- Product name.
+
+Center:
+- Home
+- Features
+- How It Works
+- Templates
+- About
+- FAQ
+
+Right:
+- Sign in / Local Workspace
+- Primary CTA: Start Creating
+
+Navigation requirements:
+- Sticky navigation.
+- Transparent or white background initially.
+- Subtle shadow or border on scroll.
+- Smooth section navigation.
+- Responsive mobile navigation.
+- Functional links.
+
+Since there is no backend, do not implement fake authentication. Use an optional local profile or direct local workspace experience.
+
+B. HERO SECTION
+
+This is the most important landing page section.
+
+Headline:
+
+"Turn Complex Ideas Into Clear Visual Flows."
+
+Supporting description:
+
+"Create beautiful, structured flowcharts with an intuitive visual workspace. Design processes, map ideas and bring your logic to life — all in one simple place."
+
+Primary CTA:
+"Start Creating — It's Free"
+
+Secondary CTA:
+"Explore Templates"
+
+Include a small supporting line:
+
+"No installation. No complicated setup. Just open and create."
+
+Visual composition:
+
+Show a realistic, attractive FlowCraft editor preview on the right or underneath the hero content.
+
+The preview should contain:
+- A realistic sample flowchart.
+- Connected process nodes.
+- Decision branches.
+- A small editor toolbar.
+- A subtle shape sidebar.
+- A clean canvas.
+
+This preview should visually communicate the actual product.
+
+Use a real React component or a carefully constructed static preview. Do not use a random stock image as the product preview.
+
+C. TRUST / BENEFIT STRIP
+
+Show four concise benefits:
+
+- Easy drag-and-drop editing.
+- Professional diagram output.
+- Flexible customization.
+- Local browser saving.
+
+Do not invent customer counts, ratings or testimonials.
+
+D. ABOUT SECTION
+
+Section headline:
+
+"Make Your Ideas Easier to Understand."
+
+Description:
+
+"Great ideas deserve clear communication. FlowCraft provides a simple visual workspace where complicated processes become structured, understandable and easy-to-share diagrams."
+
+Explain the product's purpose.
+
+Show three principles:
+
+1. Clarity — Organize complex information visually.
+2. Control — Customize every element of your diagram.
+3. Simplicity — Create professional flowcharts without a steep learning curve.
+
+E. FEATURES SECTION
+
+Section heading:
+
+"Everything You Need to Build Better Flowcharts."
+
+Description:
+
+"From your first shape to your final export, every tool is designed to make diagram creation effortless."
+
+Create attractive feature cards for:
+
+1. Drag-and-Drop Editor
+2. Standard Flowchart Shapes
+3. Smart Connectors
+4. Custom Styling
+5. Automatic Layout
+6. Infinite Canvas
+7. Ready-Made Templates
+8. Undo and Redo
+9. Auto Save
+10. Multiple Export Formats
+11. Local Diagram Management
+12. Keyboard Shortcuts
+
+Each feature card should include:
+- Relevant Lucide icon.
+- Feature title.
+- Short meaningful description.
+- Subtle hover interaction.
+
+F. HOW IT WORKS SECTION
+
+Headline:
+
+"From Idea to Flowchart in Three Simple Steps."
+
+Step 1: Build Your Structure.
+"Choose shapes from the library and place them on your canvas."
+
+Step 2: Connect Your Ideas.
+"Add text, connect elements, customize styles and organize your workflow."
+
+Step 3: Save and Export.
+"Save your diagram locally and download it in your preferred format."
+
+Use a visually attractive three-step layout with illustrations or actual miniature interface previews.
+
+G. PRODUCT SHOWCASE SECTION
+
+Headline:
+
+"Your Entire Diagramming Workspace, One Screen."
+
+Description:
+
+"Everything you need to create and refine diagrams, organized into one intuitive editor."
+
+Show a large realistic FlowCraft editor preview.
+
+Highlight:
+- Shape library.
+- Canvas.
+- Properties panel.
+- Toolbar.
+- Export functionality.
+
+CTA:
+"Open FlowCraft Editor"
+
+The CTA must open the actual working editor.
+
+H. TEMPLATES SECTION
+
+Headline:
+
+"Start With a Structure. Make It Your Own."
+
+Show template cards with actual diagram previews.
+
+Categories:
+
+- Algorithms.
+- Programming Logic.
+- Business Processes.
+- Login and Authentication.
+- Decision Trees.
+- Software Workflows.
+- Education.
+- System Processes.
+
+Each template must be functional.
+
+When the user clicks a template:
+1. Create a new editable diagram using that template's nodes and edges.
+2. Open the editor.
+3. Allow complete modification.
+4. Preserve the original template.
+
+I. WHY FLOWCRAFT SECTION
+
+Headline:
+
+"Designed for the Way You Think."
+
+Four advantages:
+
+- Intuitive by Design.
+- Flexible by Nature.
+- Professional by Default.
+- Your Workspace, Your Control.
+
+Explain each benefit using short professional copy.
+
+J. FAQ SECTION
+
+Create a working accordion component.
+
+Questions:
+
+1. What is FlowCraft?
+2. How do I create a flowchart?
+3. Is FlowCraft free?
+4. Can I customize the shapes?
+5. Can I save my diagrams?
+6. Which formats can I export?
+7. Do I need to install anything?
+8. Can I use FlowCraft on mobile?
+9. Where are my diagrams stored?
+10. Can I edit saved flowcharts?
+
+Answers must be accurate.
+
+Clearly explain that diagrams are stored in the user's browser and are not automatically synced across devices.
+
+K. FINAL CALL TO ACTION
+
+Headline:
+
+"Your Next Great Idea Starts With a Flowchart."
+
+Description:
+
+"Bring clarity to your processes. Start creating professional diagrams today."
+
+CTA:
+"Create Your First Flowchart"
+
+Secondary line:
+"Free to use. No installation required."
+
+L. FOOTER
+
+Include:
+
+Product:
+- Editor
+- Templates
+- Features
+
+Company:
+- About
+- Help
+- Contact (do not create a nonfunctional contact form)
+
+Resources:
+- How It Works
+- FAQ
+- Getting Started
+
+Legal:
+- Privacy
+- Terms
+
+Also include:
+- Logo.
+- Short product description.
+- Copyright year dynamically generated.
+- Back-to-top control.
+
+==================================================
+6. DASHBOARD — LOCAL WORKSPACE
+==================================================
+
+Create a professional dashboard.
+
+Page heading:
+
+"Your Workspace"
+
+Description:
+
+"Manage your diagrams and continue where your ideas left off."
+
+Top section:
+- New Flowchart button.
+- Import Diagram button.
+- Search bar.
+
+Dashboard overview:
+- Total diagrams.
+- Recent diagrams.
+- Favorites.
+- Last edited.
+
+These statistics must be calculated from locally stored data, not hardcoded.
+
+Diagram listing:
+
+Each diagram card should show:
+- Diagram thumbnail.
+- Diagram title.
+- Created date.
+- Last modified date.
+- Favorite status.
+- More actions menu.
+
+Actions:
+- Open.
+- Rename.
+- Duplicate.
+- Favorite / Unfavorite.
+- Export.
+- Delete.
+
+Add:
+- Grid view.
+- List view.
+- Search.
+- Sorting by name, creation date and last modified date.
+- Empty state.
+- Confirmation modal before deleting.
+
+Empty state message:
+
+"Your workspace is ready."
+
+"Create your first flowchart and start turning ideas into clear visual diagrams."
+
+Button:
+"Create New Flowchart"
+
+==================================================
+7. ACTUAL FLOWCHART EDITOR
+==================================================
+
+THIS IS THE CORE PRODUCT.
+
+Do not make this a static visual demonstration.
+
+Build a fully interactive flowchart editor using React Flow.
+
+EDITOR LAYOUT:
+
+A. TOP TOOLBAR
+
+Left:
+- FlowCraft logo.
+- Editable diagram name.
+- Back to Dashboard.
+
+Center:
+- Undo.
+- Redo.
+- Copy.
+- Paste.
+- Delete.
+- Zoom in.
+- Zoom out.
+- Fit to screen.
+
+Right:
+- Save status.
+- Export.
+- More options.
+
+Save status examples:
+- Saved locally.
+- Saving...
+- Unsaved changes.
+
+B. LEFT SIDEBAR — SHAPE LIBRARY
+
+Create searchable shape categories.
+
+Basic flowchart shapes:
+
+1. Start / End — Rounded rectangle or terminator.
+2. Process — Rectangle.
+3. Decision — Diamond.
+4. Input / Output — Parallelogram.
+5. Document.
+6. Multiple Documents.
+7. Database.
+8. Manual Input.
+9. Preparation.
+10. Delay.
+11. Connector.
+12. Off-page Connector.
+13. Subprocess.
+14. Annotation.
+
+Each shape must:
+- Have a visual preview.
+- Be draggable.
+- Support adding through click.
+- Receive a unique ID.
+- Have editable text.
+- Support resizing where appropriate.
+
+Dragging a shape should create a new node on the canvas at the correct position.
+
+C. CENTRAL CANVAS
+
+Create a large interactive diagram canvas.
+
+Canvas capabilities:
+
+1. Infinite-style pannable canvas.
+2. Zoom in/out.
+3. Mouse wheel zoom.
+4. Pan using mouse drag.
+5. Fit diagram to screen.
+6. Optional background grid.
+7. Snap-to-grid.
+8. Mini-map.
+9. Selection rectangle.
+10. Multi-node selection.
+11. Keyboard navigation.
+
+The canvas should have a light background and subtle grid.
+
+D. NODE FUNCTIONALITY
+
+Every node should support:
+
+- Click to select.
+- Double-click to edit text.
+- Drag to move.
+- Resize.
+- Delete.
+- Duplicate.
+- Copy and paste.
+- Change background.
+- Change border color.
+- Change border width.
+- Change font size.
+- Change font weight.
+- Change text color.
+- Change text alignment.
+- Lock and unlock.
+- Bring forward / send backward where applicable.
+
+Use custom React Flow node components for professional shapes.
+
+Ensure the actual visual geometry matches the selected flowchart symbol.
+
+E. CONNECTOR SYSTEM
+
+Connections are essential.
+
+Implement:
+
+- Connect nodes by dragging handles.
+- Directional arrows.
+- Straight connectors.
+- Smooth-step connectors.
+- Bezier connectors.
+- Dashed connectors.
+- Solid connectors.
+- Custom connector colors.
+- Custom line thickness.
+- Different arrowheads.
+- Connection labels.
+
+For decision nodes, provide two clearly identifiable outgoing branches.
+
+Support branch labels such as:
+- Yes
+- No
+- True
+- False
+
+Users should be able to edit edge labels.
+
+Connections must remain attached to nodes when nodes move.
+
+Prevent invalid connections where possible.
+
+F. RIGHT SIDEBAR — PROPERTIES PANEL
+
+When a node is selected, show:
+
+General:
+- Node label.
+- Shape type.
+- Width.
+- Height.
+
+Appearance:
+- Fill color.
+- Border color.
+- Border width.
+- Border radius where appropriate.
+- Opacity.
+
+Typography:
+- Font size.
+- Font family.
+- Font weight.
+- Text color.
+- Text alignment.
+
+Position:
+- X coordinate.
+- Y coordinate.
+
+When an edge is selected, show:
+
+- Connector type.
+- Line color.
+- Thickness.
+- Line style.
+- Arrow style.
+- Label.
+- Label position.
+
+When nothing is selected, show canvas settings.
+
+G. SMART ALIGNMENT
+
+Implement:
+
+- Align left.
+- Align center.
+- Align right.
+- Align top.
+- Align middle.
+- Align bottom.
+- Distribute horizontally.
+- Distribute vertically.
+- Snap to grid.
+- Smart alignment guides.
+- Automatic diagram arrangement.
+
+Use a graph layout algorithm such as dagre for automatic layout.
+
+Auto layout should preserve graph connections and arrange nodes without unnecessary overlap.
+
+H. EDITOR INTERACTION FEATURES
+
+Implement:
+
+- Undo and redo.
+- Copy and paste.
+- Duplicate.
+- Group and ungroup if supported.
+- Multi-selection.
+- Delete selected elements.
+- Select all.
+- Lock and unlock.
+- Keyboard shortcuts.
+- Context menu on right-click.
+
+Keyboard shortcuts:
+
+Ctrl/Cmd + Z: Undo.
+Ctrl/Cmd + Shift + Z: Redo.
+Ctrl/Cmd + C: Copy.
+Ctrl/Cmd + V: Paste.
+Ctrl/Cmd + D: Duplicate.
+Delete / Backspace: Delete selection.
+Ctrl/Cmd + A: Select all.
+Ctrl/Cmd + S: Save.
+Escape: Deselect.
+Ctrl/Cmd + Plus: Zoom in.
+Ctrl/Cmd + Minus: Zoom out.
+
+Avoid browser shortcut conflicts where possible.
+
+I. CANVAS SETTINGS
+
+- Grid visibility.
+- Snap-to-grid toggle.
+- Grid size.
+- Canvas background.
+- Zoom percentage.
+- Fit view.
+- Minimap visibility.
+- Lock canvas.
+
+==================================================
+8. AUTO SAVE AND LOCAL STORAGE
+==================================================
+
+This requirement is critical.
+
+There is no backend.
+
+Use IndexedDB for storing diagram data and localStorage for lightweight application settings.
+
+Recommended data model:
+
+Diagram:
+- id
+- title
+- nodes
+- edges
+- viewport
+- createdAt
+- updatedAt
+- isFavorite
+- thumbnail
+- version
+
+Implement reliable automatic saving.
+
+Behavior:
+
+1. Save a new diagram after its creation.
+2. Save changes when nodes move.
+3. Save changes when text changes.
+4. Save changes when edges are created or modified.
+5. Save changes when styling changes.
+6. Debounce rapid updates to avoid unnecessary writes.
+7. Show the save status.
+8. Recover the latest saved state after page refresh.
+9. Preserve viewport and zoom.
+10. Avoid creating duplicate diagrams during autosave.
+
+Create a storage service abstraction.
+
+All diagram CRUD operations should go through that service.
+
+Include:
+- Create.
+- Read.
+- Update.
+- Delete.
+- Duplicate.
+- Search.
+- Favorite.
+
+Add import/export backup functionality.
+
+IMPORTANT:
+Browser storage is local to the device and browser. Explain this limitation in the product's privacy information.
+
+==================================================
+9. EXPORT AND IMPORT SYSTEM
+==================================================
+
+Implement functional exports.
+
+Supported export formats:
+
+1. PNG
+2. JPEG
+3. SVG
+4. PDF
+5. JSON
+
+PNG:
+- Export the complete diagram.
+- Support transparent or white background.
+- High-resolution export.
+
+JPEG:
+- Export with white background.
+- Good image quality.
+
+SVG:
+- Preserve vector quality.
+- Include diagram shapes and connectors.
+
+PDF:
+- Export diagram to a downloadable PDF.
+- Fit the diagram to the page.
+- Preserve readability.
+
+JSON:
+- Export the complete diagram structure.
+- Include nodes, edges, styles and metadata.
+
+Import:
+
+- Import FlowCraft JSON files.
+- Validate file structure before importing.
+- Show helpful errors for invalid files.
+- Create a new diagram without overwriting an existing one.
+- Support JSON backup and restore.
+
+Do not show an export button unless its functionality works.
+
+==================================================
+10. TEMPLATE SYSTEM
+==================================================
+
+Create at least 10 genuinely useful editable templates.
+
+1. Login Authentication Flowchart.
+2. Student Admission Process.
+3. ATM Transaction Process.
+4. Online Shopping Workflow.
+5. Software Development Lifecycle.
+6. Student Examination Process.
+7. Simple Calculator Algorithm.
+8. User Registration Workflow.
+9. Decision-Making Flowchart.
+10. Employee Recruitment Process.
+
+Each template must have:
+- Actual nodes.
+- Actual edges.
+- Proper branch labels.
+- Correct flow direction.
+- Realistic example text.
+
+Templates should be stored as reusable local configuration objects.
+
+Clicking a template must create an editable copy.
+
+Do not make template cards that simply display images.
+
+==================================================
+11. ADDITIONAL PROFESSIONAL FEATURES
+==================================================
+
+Implement where feasible:
+
+- Diagram duplication.
+- Favorites.
+- Recently edited.
+- Search.
+- Folder organization.
+- List/grid dashboard view.
+- Context menus.
+- Diagram thumbnails.
+- Version history within local browser storage.
+- Keyboard shortcut help modal.
+- First-time user onboarding.
+- Empty states.
+- Confirmation dialogs.
+- Toast notifications.
+- Autosave status.
+- Export settings modal.
+- Import validation.
+- Error boundaries.
+
+Do not add features that are merely decorative.
+
+==================================================
+12. RESPONSIVE DESIGN
+==================================================
+
+Marketing website:
+
+Desktop:
+- Full navigation.
+- Large hero.
+- Multi-column sections.
+
+Tablet:
+- Adjusted spacing.
+- Flexible grids.
+- Responsive preview.
+
+Mobile:
+- Hamburger navigation.
+- Single-column layout.
+- Proper text sizes.
+- Touch-friendly buttons.
+- Responsive cards.
+
+Editor:
+
+Desktop:
+- Full editor interface.
+
+Tablet:
+- Collapsible sidebars.
+
+Mobile:
+- Simplified editing interface.
+- Collapsible shape library.
+- Accessible properties panel.
+- Touch-friendly controls.
+
+Do not simply shrink the desktop interface.
+
+==================================================
+13. ANIMATIONS AND MICRO-INTERACTIONS
+==================================================
+
+Use Framer Motion.
+
+Implement:
+
+- Smooth section reveal animations.
+- Subtle hero entrance animation.
+- Button hover transitions.
+- Card hover elevation.
+- Navigation transitions.
+- Accordion animation.
+- Modal entrance and exit.
+- Toast transitions.
+- Dashboard loading states.
+- Smooth page transitions where appropriate.
+
+Keep animations subtle, premium and performance-friendly.
+
+Avoid:
+- Excessive bouncing.
+- Flashy effects.
+- Unnecessary parallax.
+- Continuous distracting animations.
+
+==================================================
+14. ACCESSIBILITY AND USABILITY
+==================================================
+
+Implement:
+
+- Semantic HTML.
+- Accessible labels.
+- Keyboard navigation.
+- Visible focus states.
+- Good color contrast.
+- Accessible dialogs.
+- Clear error messages.
+- Responsive touch targets.
+
+Do not rely only on color to communicate node status or selection.
+
+==================================================
+15. PROJECT STRUCTURE
+==================================================
+
+Use a modular architecture similar to:
+
+src/
+  components/
+    layout/
+    navigation/
+    landing/
+    dashboard/
+    editor/
+    shapes/
+    canvas/
+    panels/
+    toolbar/
+    modals/
+    common/
+
+  pages/
+    Home.tsx
+    About.tsx
+    Templates.tsx
+    Dashboard.tsx
+    Editor.tsx
+    Help.tsx
+    Privacy.tsx
+
+  store/
+    editorStore.ts
+    appStore.ts
+
+  services/
+    database.ts
+    diagramService.ts
+    exportService.ts
+    importService.ts
+    templateService.ts
+
+  hooks/
+    useAutoSave.ts
+    useKeyboardShortcuts.ts
+
+  types/
+    diagram.ts
+    node.ts
+    edge.ts
+
+  data/
+    templates.ts
+    shapes.ts
+
+  utils/
+    layout.ts
+    validation.ts
+    helpers.ts
+
+  styles/
+    globals.css
+
+Use TypeScript types properly.
+
+Keep components reusable.
+
+Avoid giant components and duplicated code.
+
+==================================================
+16. PERFORMANCE AND CODE QUALITY
+==================================================
+
+Requirements:
+
+- Avoid unnecessary React re-renders.
+- Optimize canvas interactions.
+- Use memoization where useful.
+- Keep drag-and-drop smooth.
+- Debounce persistence operations.
+- Handle large diagrams gracefully.
+- Use lazy loading where useful.
+- Avoid unnecessary dependencies.
+- Maintain clean TypeScript code.
+- Resolve all console errors.
+- Avoid placeholder functionality.
+- Avoid hardcoded dashboard statistics.
+- Do not use fake data in the user's workspace.
+
+Seed template data is allowed.
+
+==================================================
+17. PRODUCT QUALITY REQUIREMENTS
+==================================================
+
+The final application must satisfy these conditions:
+
+1. Landing page looks like a professional commercial SaaS product.
+2. Every navigation link works.
+3. Start Creating opens the actual editor.
+4. Dashboard displays locally saved diagrams.
+5. Users can drag shapes into the canvas.
+6. Users can connect shapes.
+7. Users can edit node text.
+8. Users can customize styles.
+9. Users can select and delete elements.
+10. Undo and redo work correctly.
+11. Keyboard shortcuts work.
+12. Automatic layout works.
+13. Autosave works.
+14. Refreshing the page preserves diagrams.
+15. Users can create and edit templates.
+16. Export formats generate valid files.
+17. Import validates and restores diagrams.
+18. Dashboard search works.
+19. Rename, duplicate and delete work.
+20. Mobile layouts are usable.
+21. No fake buttons.
+22. No dead navigation links.
+23. No AI functionality.
+24. No backend dependency.
+25. No API keys required.
+
+==================================================
+18. DEVELOPMENT EXECUTION INSTRUCTIONS
+==================================================
+
+Do not generate a superficial UI and claim the product is complete.
+
+Follow this development sequence:
+
+PHASE 1:
+Set up the project, dependencies, theme, typography, routes and reusable components.
+
+PHASE 2:
+Build the complete marketing website with all landing page sections.
+
+PHASE 3:
+Build the dashboard and local diagram management system.
+
+PHASE 4:
+Build the interactive React Flow editor, custom shapes, connectors and property panels.
+
+PHASE 5:
+Implement undo/redo, keyboard shortcuts, alignment, auto layout and editor interactions.
+
+PHASE 6:
+Implement IndexedDB persistence, autosave, import and export.
+
+PHASE 7:
+Build the editable template library.
+
+PHASE 8:
+Implement responsive layouts, accessibility, animations and final UI refinement.
+
+PHASE 9:
+Test all major functionality.
+
+Before finishing:
+- Run the application.
+- Resolve TypeScript errors.
+- Resolve build errors.
+- Test all navigation.
+- Test diagram creation.
+- Test shape dragging and connecting.
+- Test editing and styling.
+- Test refresh persistence.
+- Test import/export.
+- Test responsive layouts.
+
+Do not stop after building the landing page.
+
+If a feature is too large to implement immediately, prioritize a genuinely working implementation over a decorative placeholder.
+
+Do not remove functionality simply to make the UI look cleaner.
+
+==================================================
+FINAL EXPECTATION
+==================================================
+
+Deliver a complete, polished and usable frontend SaaS product.
+
+The result should feel like a real commercial diagramming platform, not a college mini-project or a generic template website.
+
+The marketing website should convince visitors to use the product.
+
+The dashboard should make managing diagrams effortless.
+
+The editor should provide a smooth, reliable and professional flowchart creation experience.
+
+The application should be entirely frontend-based and work locally without any backend or AI service.
+
+Prioritize functional quality, visual consistency, professional typography, excellent spacing, intuitive interactions and product-level polish.
+
+Build FlowCraft as a product people would genuinely want to use.
